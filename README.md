@@ -16,6 +16,8 @@ Indoapril fokus pada keranjang multi-produk sehingga satu transaksi dapat berisi
 - Form input kasir menggunakan Label, Entry, Button, Frame, dan Combobox.
 - Tabel data menggunakan Treeview.
 - Perhitungan subtotal, diskon, total bayar, uang bayar, dan kembalian.
+- Validasi stok produk saat barang ditambahkan ke keranjang.
+- Stok produk berkurang saat masuk keranjang dan kembali jika item dihapus.
 - Validasi input kosong dan angka.
 - Messagebox untuk notifikasi, error, struk pembayaran, dan konfirmasi keluar.
 - Menu bar: File, Tema, Algoritma, dan Bantuan.

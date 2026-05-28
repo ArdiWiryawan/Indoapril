@@ -5,7 +5,7 @@ from tkinter import ttk
 from tkinter.messagebox import askyesno, showerror, showinfo
 from PIL import Image, ImageTk
 
-CONFIG = {'app_name': 'Indoapril', 'window_title': 'Indoapril - Kasir Minimarket', 'subtitle': 'Kasir minimarket dengan keranjang multi-produk, searching, sorting, diskon, dan struk panjang', 'badge': 'Multi-Item Cart', 'mode': 'cart', 'geometry': '1320x880+30+5', 'default_theme': 'retail', 'theme_labels': {'retail': 'Tema Retail Biru', 'red': 'Tema Promo Merah', 'clean': 'Tema Clean Market'}, 'themes': {'retail': {'bg': '#F4F8FF', 'card': '#FFFFFF', 'accent': '#1D4ED8', 'accent_dark': '#0F2A66', 'soft': '#FFE66D', 'text': '#172033', 'button': '#93C5FD'}, 'red': {'bg': '#FFF5F5', 'card': '#FFFFFF', 'accent': '#E11D48', 'accent_dark': '#7F102A', 'soft': '#FDE68A', 'text': '#251419', 'button': '#FDA4AF'}, 'clean': {'bg': '#F8FAFC', 'card': '#FFFFFF', 'accent': '#2563EB', 'accent_dark': '#1E3A8A', 'soft': '#E2E8F0', 'text': '#111827', 'button': '#CBD5E1'}}, 'product_frame_title': 'Daftar Produk Minimarket', 'form_title': 'Form Kasir Minimarket', 'product_label': 'Pilih Produk', 'product_name_heading': 'Nama Produk', 'discount_label': 'Diskon Toko (%)', 'result_title': 'Total Keranjang', 'product_tree_height': 10, 'about': 'Indoapril adalah aplikasi kasir minimarket dengan keranjang belanja multi-produk, diskon toko, struk panjang, searching, sorting, dan riwayat transaksi.', 'products': [{'kode': 'P001', 'nama': 'Air Mineral 600ml', 'kategori': 'Minuman', 'harga': 4000, 'stok': 45}, {'kode': 'P002', 'nama': 'Mie Instan Goreng', 'kategori': 'Makanan', 'harga': 3500, 'stok': 60}, {'kode': 'P003', 'nama': 'Susu Kotak Coklat', 'kategori': 'Minuman', 'harga': 7000, 'stok': 30}, {'kode': 'P004', 'nama': 'Roti Tawar', 'kategori': 'Makanan', 'harga': 16000, 'stok': 20}, {'kode': 'P005', 'nama': 'Sabun Mandi', 'kategori': 'Kebersihan', 'harga': 5500, 'stok': 35}, {'kode': 'P006', 'nama': 'Shampoo Sachet', 'kategori': 'Kebersihan', 'harga': 2000, 'stok': 80}, {'kode': 'P007', 'nama': 'Teh Botol', 'kategori': 'Minuman', 'harga': 6000, 'stok': 38}, {'kode': 'P008', 'nama': 'Kopi Susu Kaleng', 'kategori': 'Minuman', 'harga': 9000, 'stok': 26}, {'kode': 'P009', 'nama': 'Biskuit Coklat', 'kategori': 'Snack', 'harga': 8500, 'stok': 33}, {'kode': 'P010', 'nama': 'Keripik Kentang', 'kategori': 'Snack', 'harga': 12000, 'stok': 24}, {'kode': 'P011', 'nama': 'Tisu Wajah', 'kategori': 'Rumah Tangga', 'harga': 11000, 'stok': 19}, {'kode': 'P012', 'nama': 'Pasta Gigi', 'kategori': 'Kebersihan', 'harga': 13000, 'stok': 22}, {'kode': 'P013', 'nama': 'Pulpen Biru', 'kategori': 'Alat Tulis', 'harga': 3000, 'stok': 50}, {'kode': 'P014', 'nama': 'Buku Tulis', 'kategori': 'Alat Tulis', 'harga': 5000, 'stok': 42}, {'kode': 'P015', 'nama': 'Gula Pasir 1kg', 'kategori': 'Sembako', 'harga': 17000, 'stok': 18}, {'kode': 'P016', 'nama': 'Minyak Goreng 1L', 'kategori': 'Sembako', 'harga': 21000, 'stok': 16}, {'kode': 'P017', 'nama': 'Beras 5kg', 'kategori': 'Sembako', 'harga': 68000, 'stok': 12}, {'kode': 'P018', 'nama': 'Detergen Bubuk', 'kategori': 'Rumah Tangga', 'harga': 15000, 'stok': 20}]}
+CONFIG = {'app_name': 'Indoapril', 'window_title': 'Indoapril - Kasir Minimarket', 'subtitle': 'Kasir minimarket dengan keranjang multi-produk, searching, sorting, diskon, dan struk panjang', 'badge': 'Multi-Item Cart', 'mode': 'cart', 'geometry': '1280x860+40+10', 'default_theme': 'retail', 'theme_labels': {'retail': 'Tema Retail Biru', 'red': 'Tema Promo Merah', 'clean': 'Tema Clean Market'}, 'themes': {'retail': {'bg': '#F4F8FF', 'card': '#FFFFFF', 'accent': '#1D4ED8', 'accent_dark': '#0F2A66', 'soft': '#FFE66D', 'text': '#172033', 'button': '#93C5FD'}, 'red': {'bg': '#FFF5F5', 'card': '#FFFFFF', 'accent': '#E11D48', 'accent_dark': '#7F102A', 'soft': '#FDE68A', 'text': '#251419', 'button': '#FDA4AF'}, 'clean': {'bg': '#F8FAFC', 'card': '#FFFFFF', 'accent': '#2563EB', 'accent_dark': '#1E3A8A', 'soft': '#E2E8F0', 'text': '#111827', 'button': '#CBD5E1'}}, 'product_frame_title': 'Daftar Produk Minimarket', 'form_title': 'Form Kasir Minimarket', 'product_label': 'Pilih Produk', 'product_name_heading': 'Nama Produk', 'discount_label': 'Diskon Toko (%)', 'result_title': 'Total Keranjang', 'product_tree_height': 10, 'about': 'Indoapril adalah aplikasi kasir minimarket dengan keranjang belanja multi-produk, diskon toko, struk panjang, searching, sorting, dan riwayat transaksi.', 'products': [{'kode': 'P001', 'nama': 'Air Mineral 600ml', 'kategori': 'Minuman', 'harga': 4000, 'stok': 45}, {'kode': 'P002', 'nama': 'Mie Instan Goreng', 'kategori': 'Makanan', 'harga': 3500, 'stok': 60}, {'kode': 'P003', 'nama': 'Susu Kotak Coklat', 'kategori': 'Minuman', 'harga': 7000, 'stok': 30}, {'kode': 'P004', 'nama': 'Roti Tawar', 'kategori': 'Makanan', 'harga': 16000, 'stok': 20}, {'kode': 'P005', 'nama': 'Sabun Mandi', 'kategori': 'Kebersihan', 'harga': 5500, 'stok': 35}, {'kode': 'P006', 'nama': 'Shampoo Sachet', 'kategori': 'Kebersihan', 'harga': 2000, 'stok': 80}, {'kode': 'P007', 'nama': 'Teh Botol', 'kategori': 'Minuman', 'harga': 6000, 'stok': 38}, {'kode': 'P008', 'nama': 'Kopi Susu Kaleng', 'kategori': 'Minuman', 'harga': 9000, 'stok': 26}, {'kode': 'P009', 'nama': 'Biskuit Coklat', 'kategori': 'Snack', 'harga': 8500, 'stok': 33}, {'kode': 'P010', 'nama': 'Keripik Kentang', 'kategori': 'Snack', 'harga': 12000, 'stok': 24}, {'kode': 'P011', 'nama': 'Tisu Wajah', 'kategori': 'Rumah Tangga', 'harga': 11000, 'stok': 19}, {'kode': 'P012', 'nama': 'Pasta Gigi', 'kategori': 'Kebersihan', 'harga': 13000, 'stok': 22}, {'kode': 'P013', 'nama': 'Pulpen Biru', 'kategori': 'Alat Tulis', 'harga': 3000, 'stok': 50}, {'kode': 'P014', 'nama': 'Buku Tulis', 'kategori': 'Alat Tulis', 'harga': 5000, 'stok': 42}, {'kode': 'P015', 'nama': 'Gula Pasir 1kg', 'kategori': 'Sembako', 'harga': 17000, 'stok': 18}, {'kode': 'P016', 'nama': 'Minyak Goreng 1L', 'kategori': 'Sembako', 'harga': 21000, 'stok': 16}, {'kode': 'P017', 'nama': 'Beras 5kg', 'kategori': 'Sembako', 'harga': 68000, 'stok': 12}, {'kode': 'P018', 'nama': 'Detergen Bubuk', 'kategori': 'Rumah Tangga', 'harga': 15000, 'stok': 20}]}
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ASSET_DIR = os.path.join(BASE_DIR, "assets")
 COVER_IMAGE = os.path.join(ASSET_DIR, "cover.png")
@@ -21,7 +21,8 @@ class KasirApp:
         self.window = window
         self.window.title(CONFIG["window_title"])
         self.window.geometry(CONFIG.get("geometry", "1280x860+40+10"))
-        self.window.resizable(False, False)
+        self.window.minsize(1160, 760)
+        self.window.resizable(True, True)
 
         self.products = [self.copy_product(product) for product in CONFIG["products"]]
         self.cart = []
@@ -103,7 +104,7 @@ class KasirApp:
         algorithm_menu.add_command(label="Urutkan Nama A-Z", command=self.sort_product_name_ascending)
         algorithm_menu.add_command(label="Urutkan Harga Termurah", command=self.sort_product_price_ascending)
         algorithm_menu.add_command(label="Urutkan Harga Termahal", command=self.sort_product_price_descending)
-        if CONFIG["mode"] == "shoe":
+        if CONFIG["mode"] in ("custom", "shoe"):
             algorithm_menu.add_command(label="Urutkan Stok Terbanyak", command=self.sort_stock_descending)
         if CONFIG["mode"] == "cart":
             algorithm_menu.add_command(label="Urutkan Stok Paling Sedikit", command=self.sort_stock_ascending)
@@ -168,7 +169,7 @@ class KasirApp:
         ttk.Button(self.sort_frame, text="Nama A-Z", command=self.sort_product_name_ascending).grid(row=0, column=0, padx=4)
         ttk.Button(self.sort_frame, text="Harga Termurah", command=self.sort_product_price_ascending).grid(row=0, column=1, padx=4)
         ttk.Button(self.sort_frame, text="Harga Termahal", command=self.sort_product_price_descending).grid(row=0, column=2, padx=4)
-        if CONFIG["mode"] == "shoe":
+        if CONFIG["mode"] in ("custom", "shoe"):
             ttk.Button(self.sort_frame, text="Stok Terbanyak", command=self.sort_stock_descending).grid(row=0, column=3, padx=4)
         if CONFIG["mode"] == "cart":
             ttk.Button(self.sort_frame, text="Stok Sedikit", command=self.sort_stock_ascending).grid(row=0, column=3, padx=4)
@@ -221,7 +222,7 @@ class KasirApp:
         for opt in CONFIG.get("options", []):
             fields.append((opt["label"], self.option_vars[opt["key"]], "option"))
         fields.extend([("Kode Produk", self.code_var, "entry"), ("Nama Produk", self.name_var, "entry"), ("Kategori", self.category_var, "entry"), ("Harga", self.price_var, "entry")])
-        if CONFIG["mode"] == "cart":
+        if CONFIG["mode"] in ("custom", "cart"):
             fields.append(("Stok", self.stock_var, "entry"))
         fields.extend([("Jumlah", self.qty_var, "entry"), (CONFIG.get("discount_label", "Diskon (%)"), self.discount_var, "entry"), ("Uang Bayar", self.pay_var, "entry")])
 
@@ -473,6 +474,9 @@ class KasirApp:
                     return None
                 extra_price, detail = option_result
                 unit_price += extra_price
+                if "stok" in self.selected_product and qty > self.selected_product["stok"]:
+                    showerror("Stok Tidak Cukup", f"Stok tersedia hanya {self.selected_product['stok']}.")
+                    return None
             if CONFIG["mode"] == "shoe":
                 if not self.size_var.get() or not self.color_var.get():
                     showerror("Varian Kosong", "Pilih ukuran dan warna terlebih dahulu.")
@@ -615,6 +619,10 @@ class KasirApp:
             showerror("Uang Tidak Cukup", f"Total: {rupiah(result['total'])}\nUang bayar: {rupiah(pay)}")
             return
         qty = int(self.qty_var.get())
+        if CONFIG["mode"] == "custom" and "stok" in self.selected_product:
+            self.selected_product["stok"] -= qty
+            self.stock_var.set(str(self.product_stock(self.selected_product)))
+            self.load_products_to_tree(self.products)
         if CONFIG["mode"] == "shoe":
             self.selected_product["stok"][self.size_var.get()][self.color_var.get()] -= qty
             self.stock_var.set(str(self.variant_stock()))
